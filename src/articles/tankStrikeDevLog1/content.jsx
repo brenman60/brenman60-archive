@@ -40,12 +40,25 @@ export default function Article() {
             Recently development of Tank Strike has been speeding up quite a bit and I felt like doing some sort of dev log to show and talk about some of the progress I've been making.
             I've never done any dev logs before, so I'm not sure of the formatting or how to go about it or anything.
           </p>
+        </RowText>
 
+        <RowText>
           <p>
-            Getting into the new changes, the past month I've been primarily working on optimizations, fixes, and preparations for the next few features I'm planning.
-            
+            Getting into the new changes, the past while I've been working on various new features to improve gameplay and make the game more fun to actually play overall.
           </p>
         </RowText>
+
+        <RowSeparator spacing={"50px"} />
+        <p className="sectionHeading">The Engineer</p>
+        <RowTextImages text={
+          <p>
+            I created the engineer as a means to hand off the player's responsibility to create generators to an automated system,
+            since I found that trying to juggle combat and building generators and crafting stations to be too much to handle.
+          </p>
+        } images={
+          { src: `${ARTICLES_URL}/engineer.png`, alt: "", caption: "" }
+        }>
+        </RowTextImages>
       </main>
     </>
   );
